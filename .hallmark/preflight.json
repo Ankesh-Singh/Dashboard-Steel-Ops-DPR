@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "framework": "Next.js 16 App Router",
+  "font": "Space Grotesk + Inter + Geist Mono",
+  "theme": "Cobalt",
+  "motion": "motion-on",
+  "spacing": "4pt scale"
+}
